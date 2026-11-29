@@ -49,11 +49,13 @@ The goal of this repository is not just to collect solutions. It is a record of 
 
 The code may vary in style and complexity because it was written at different stages of my learning journey. **That is what makes this repository a personal record of my progress.**
 
-## My LeetCode Profile
+## My Coding Profiles
 
-You can follow my problem-solving journey and practice progress on LeetCode:
+You can follow my problem-solving journey and practice progress on:
 
-**[Visit my LeetCode profile](https://leetcode.com/u/krishnaraipuria/)**
+**LeetCode:** [Visit my LeetCode profile](https://leetcode.com/u/krishnaraipuria/)
+
+**TakeUForward:** [Visit my TakeUForward profile](https://takeuforward.org/profile/krishnaraipuria)
 
 ## Note
 
